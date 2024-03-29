@@ -32,4 +32,7 @@ It is designed to highlight industry level coding practicies and flow, including
   * Factory methods
   * Singletons for history dataframe
   * Strategy patterns for scalability like adding more plugins
+* Coding patterns
+  *  "Look Before You Leap" (LBYL) 
+  *  "Easier to Ask for Forgiveness than Permission" (EAFP)
 
