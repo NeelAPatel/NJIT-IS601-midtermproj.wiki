@@ -34,5 +34,7 @@ It is designed to highlight industry level coding practicies and flow, including
   * Strategy patterns for scalability like adding more plugins
 * Coding patterns
   *  "Look Before You Leap" (LBYL) 
+      * Check for error causing conditions before running rest of the function
   *  "Easier to Ask for Forgiveness than Permission" (EAFP)
+     *  try catch
 
