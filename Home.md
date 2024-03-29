@@ -1,7 +1,7 @@
-Welcome to the NJIT-IS601-midtermproj wiki!
+**Welcome to the NJIT-IS601-midtermproj wiki!**
 
-Author: Neel Patel 
-ID: nap48
+**Author: Neel Patel **
+**ID: nap48**
 
 ## Project Description
 
