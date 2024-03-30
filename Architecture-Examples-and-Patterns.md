@@ -6,6 +6,7 @@ The entire codebase is designed with following coding principles in mind. Below 
 
 
 ## EAFP / LBYL 
+
 plugin/history/__init__.py
 ![image](https://github.com/NeelAPatel/NJIT-IS601-midtermproj/assets/8960854/43636736-0a76-4b96-ab83-5b519d40ad18)
 
@@ -20,3 +21,5 @@ On the otherhand EAFP is conducted with numerous try-catch methods everywhere in
 app/__init__.py
 ![image](https://github.com/NeelAPatel/NJIT-IS601-midtermproj/assets/8960854/4293fe76-70a1-42eb-a205-9b431b750c5d)
 
+plugins/history/__init__.py
+![image](https://github.com/NeelAPatel/NJIT-IS601-midtermproj/assets/8960854/6a3cefba-95ac-474e-a203-fc2e83f0e19a)
