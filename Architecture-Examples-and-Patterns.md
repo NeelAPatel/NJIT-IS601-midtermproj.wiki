@@ -23,3 +23,11 @@ app/__init__.py
 
 plugins/history/__init__.py
 ![image](https://github.com/NeelAPatel/NJIT-IS601-midtermproj/assets/8960854/6a3cefba-95ac-474e-a203-fc2e83f0e19a)
+
+
+## Singleton used for history dataframe fetch
+![image](https://github.com/NeelAPatel/NJIT-IS601-midtermproj/assets/8960854/2900b03e-bdfd-4c9e-8ef5-8d61625fc518)
+
+## Plugins
+![image](https://github.com/NeelAPatel/NJIT-IS601-midtermproj/assets/8960854/30d03aa5-7a4b-455b-8493-6dd04f0e30ac)
+
